@@ -1,0 +1,590 @@
+[
+  {
+    "tag": "disc_probe_w2",
+    "weight_kg": 2,
+    "distance_km": 100,
+    "category": "standard",
+    "price": 330.0
+  },
+  {
+    "tag": "disc_probe_w2",
+    "weight_kg": 2,
+    "distance_km": 260,
+    "category": "standard",
+    "price": 730.0
+  },
+  {
+    "tag": "disc_probe_w2",
+    "weight_kg": 2,
+    "distance_km": 280,
+    "category": "standard",
+    "price": 780.0
+  },
+  {
+    "tag": "disc_probe_w2",
+    "weight_kg": 2,
+    "distance_km": 300,
+    "category": "standard",
+    "price": 747.0
+  },
+  {
+    "tag": "disc_probe_w2",
+    "weight_kg": 2,
+    "distance_km": 400,
+    "category": "standard",
+    "price": 972.0
+  },
+  {
+    "tag": "disc_probe_w2",
+    "weight_kg": 2,
+    "distance_km": 500,
+    "category": "standard",
+    "price": 1197.0
+  },
+  {
+    "tag": "disc_probe_w2",
+    "weight_kg": 2,
+    "distance_km": 700,
+    "category": "standard",
+    "price": 1647.0
+  },
+  {
+    "tag": "disc_probe_w2",
+    "weight_kg": 2,
+    "distance_km": 1000,
+    "category": "standard",
+    "price": 2322.0
+  },
+  {
+    "tag": "disc_probe_w2",
+    "weight_kg": 2,
+    "distance_km": 1500,
+    "category": "standard",
+    "price": 3447.0
+  },
+  {
+    "tag": "disc_probe_w2",
+    "weight_kg": 2,
+    "distance_km": 2000,
+    "category": "standard",
+    "price": 4572.0
+  },
+  {
+    "tag": "disc_probe_w2",
+    "weight_kg": 2,
+    "distance_km": 3000,
+    "category": "standard",
+    "price": 6822.0
+  },
+  {
+    "tag": "disc_probe_w2",
+    "weight_kg": 2,
+    "distance_km": 5000,
+    "category": "standard",
+    "price": 11322.0
+  },
+  {
+    "tag": "disc_probe_w5",
+    "weight_kg": 5,
+    "distance_km": 100,
+    "category": "standard",
+    "price": 450.0
+  },
+  {
+    "tag": "disc_probe_w5",
+    "weight_kg": 5,
+    "distance_km": 260,
+    "category": "standard",
+    "price": 765.0
+  },
+  {
+    "tag": "disc_probe_w5",
+    "weight_kg": 5,
+    "distance_km": 280,
+    "category": "standard",
+    "price": 810.0
+  },
+  {
+    "tag": "disc_probe_w5",
+    "weight_kg": 5,
+    "distance_km": 300,
+    "category": "standard",
+    "price": 855.0
+  },
+  {
+    "tag": "disc_probe_w5",
+    "weight_kg": 5,
+    "distance_km": 400,
+    "category": "standard",
+    "price": 1080.0
+  },
+  {
+    "tag": "disc_probe_w5",
+    "weight_kg": 5,
+    "distance_km": 500,
+    "category": "standard",
+    "price": 1305.0
+  },
+  {
+    "tag": "disc_probe_w5",
+    "weight_kg": 5,
+    "distance_km": 700,
+    "category": "standard",
+    "price": 1755.0
+  },
+  {
+    "tag": "disc_probe_w5",
+    "weight_kg": 5,
+    "distance_km": 1000,
+    "category": "standard",
+    "price": 2430.0
+  },
+  {
+    "tag": "disc_probe_w5",
+    "weight_kg": 5,
+    "distance_km": 1500,
+    "category": "standard",
+    "price": 3555.0
+  },
+  {
+    "tag": "disc_probe_w5",
+    "weight_kg": 5,
+    "distance_km": 2000,
+    "category": "standard",
+    "price": 4680.0
+  },
+  {
+    "tag": "disc_probe_w5",
+    "weight_kg": 5,
+    "distance_km": 3000,
+    "category": "standard",
+    "price": 6930.0
+  },
+  {
+    "tag": "disc_probe_w5",
+    "weight_kg": 5,
+    "distance_km": 5000,
+    "category": "standard",
+    "price": 11430.0
+  },
+  {
+    "tag": "disc_probe_w10",
+    "weight_kg": 10,
+    "distance_km": 100,
+    "category": "standard",
+    "price": 650.0
+  },
+  {
+    "tag": "disc_probe_w10",
+    "weight_kg": 10,
+    "distance_km": 260,
+    "category": "standard",
+    "price": 945.0
+  },
+  {
+    "tag": "disc_probe_w10",
+    "weight_kg": 10,
+    "distance_km": 280,
+    "category": "standard",
+    "price": 990.0
+  },
+  {
+    "tag": "disc_probe_w10",
+    "weight_kg": 10,
+    "distance_km": 300,
+    "category": "standard",
+    "price": 1035.0
+  },
+  {
+    "tag": "disc_probe_w10",
+    "weight_kg": 10,
+    "distance_km": 400,
+    "category": "standard",
+    "price": 1260.0
+  },
+  {
+    "tag": "disc_probe_w10",
+    "weight_kg": 10,
+    "distance_km": 500,
+    "category": "standard",
+    "price": 1485.0
+  },
+  {
+    "tag": "disc_probe_w10",
+    "weight_kg": 10,
+    "distance_km": 700,
+    "category": "standard",
+    "price": 1935.0
+  },
+  {
+    "tag": "disc_probe_w10",
+    "weight_kg": 10,
+    "distance_km": 1000,
+    "category": "standard",
+    "price": 2610.0
+  },
+  {
+    "tag": "disc_probe_w10",
+    "weight_kg": 10,
+    "distance_km": 1500,
+    "category": "standard",
+    "price": 3735.0
+  },
+  {
+    "tag": "disc_probe_w10",
+    "weight_kg": 10,
+    "distance_km": 2000,
+    "category": "standard",
+    "price": 4860.0
+  },
+  {
+    "tag": "disc_probe_w10",
+    "weight_kg": 10,
+    "distance_km": 3000,
+    "category": "standard",
+    "price": 7110.0
+  },
+  {
+    "tag": "disc_probe_w10",
+    "weight_kg": 10,
+    "distance_km": 5000,
+    "category": "standard",
+    "price": 11610.0
+  },
+  {
+    "tag": "disc_probe_w14",
+    "weight_kg": 14,
+    "distance_km": 100,
+    "category": "standard",
+    "price": 729.0
+  },
+  {
+    "tag": "disc_probe_w14",
+    "weight_kg": 14,
+    "distance_km": 260,
+    "category": "standard",
+    "price": 1089.0
+  },
+  {
+    "tag": "disc_probe_w14",
+    "weight_kg": 14,
+    "distance_km": 280,
+    "category": "standard",
+    "price": 1134.0
+  },
+  {
+    "tag": "disc_probe_w14",
+    "weight_kg": 14,
+    "distance_km": 300,
+    "category": "standard",
+    "price": 1179.0
+  },
+  {
+    "tag": "disc_probe_w14",
+    "weight_kg": 14,
+    "distance_km": 400,
+    "category": "standard",
+    "price": 1404.0
+  },
+  {
+    "tag": "disc_probe_w14",
+    "weight_kg": 14,
+    "distance_km": 500,
+    "category": "standard",
+    "price": 1629.0
+  },
+  {
+    "tag": "disc_probe_w14",
+    "weight_kg": 14,
+    "distance_km": 700,
+    "category": "standard",
+    "price": 2079.0
+  },
+  {
+    "tag": "disc_probe_w14",
+    "weight_kg": 14,
+    "distance_km": 1000,
+    "category": "standard",
+    "price": 2754.0
+  },
+  {
+    "tag": "disc_probe_w14",
+    "weight_kg": 14,
+    "distance_km": 1500,
+    "category": "standard",
+    "price": 3879.0
+  },
+  {
+    "tag": "disc_probe_w14",
+    "weight_kg": 14,
+    "distance_km": 2000,
+    "category": "standard",
+    "price": 5004.0
+  },
+  {
+    "tag": "disc_probe_w14",
+    "weight_kg": 14,
+    "distance_km": 3000,
+    "category": "standard",
+    "price": 7254.0
+  },
+  {
+    "tag": "disc_probe_w14",
+    "weight_kg": 14,
+    "distance_km": 5000,
+    "category": "standard",
+    "price": 11754.0
+  },
+  {
+    "tag": "disc_probe_w20",
+    "weight_kg": 20,
+    "distance_km": 100,
+    "category": "standard",
+    "price": 945.0
+  },
+  {
+    "tag": "disc_probe_w20",
+    "weight_kg": 20,
+    "distance_km": 260,
+    "category": "standard",
+    "price": 1305.0
+  },
+  {
+    "tag": "disc_probe_w20",
+    "weight_kg": 20,
+    "distance_km": 280,
+    "category": "standard",
+    "price": 1350.0
+  },
+  {
+    "tag": "disc_probe_w20",
+    "weight_kg": 20,
+    "distance_km": 300,
+    "category": "standard",
+    "price": 1395.0
+  },
+  {
+    "tag": "disc_probe_w20",
+    "weight_kg": 20,
+    "distance_km": 400,
+    "category": "standard",
+    "price": 1620.0
+  },
+  {
+    "tag": "disc_probe_w20",
+    "weight_kg": 20,
+    "distance_km": 500,
+    "category": "standard",
+    "price": 1845.0
+  },
+  {
+    "tag": "disc_probe_w20",
+    "weight_kg": 20,
+    "distance_km": 700,
+    "category": "standard",
+    "price": 2295.0
+  },
+  {
+    "tag": "disc_probe_w20",
+    "weight_kg": 20,
+    "distance_km": 1000,
+    "category": "standard",
+    "price": 2970.0
+  },
+  {
+    "tag": "disc_probe_w20",
+    "weight_kg": 20,
+    "distance_km": 1500,
+    "category": "standard",
+    "price": 4095.0
+  },
+  {
+    "tag": "disc_probe_w20",
+    "weight_kg": 20,
+    "distance_km": 2000,
+    "category": "standard",
+    "price": 5220.0
+  },
+  {
+    "tag": "disc_probe_w20",
+    "weight_kg": 20,
+    "distance_km": 3000,
+    "category": "standard",
+    "price": 7470.0
+  },
+  {
+    "tag": "disc_probe_w20",
+    "weight_kg": 20,
+    "distance_km": 5000,
+    "category": "standard",
+    "price": 11970.0
+  },
+  {
+    "tag": "disc_probe_w50",
+    "weight_kg": 50,
+    "distance_km": 100,
+    "category": "standard",
+    "price": 2025.0
+  },
+  {
+    "tag": "disc_probe_w50",
+    "weight_kg": 50,
+    "distance_km": 260,
+    "category": "standard",
+    "price": 2385.0
+  },
+  {
+    "tag": "disc_probe_w50",
+    "weight_kg": 50,
+    "distance_km": 280,
+    "category": "standard",
+    "price": 2430.0
+  },
+  {
+    "tag": "disc_probe_w50",
+    "weight_kg": 50,
+    "distance_km": 300,
+    "category": "standard",
+    "price": 2475.0
+  },
+  {
+    "tag": "disc_probe_w50",
+    "weight_kg": 50,
+    "distance_km": 400,
+    "category": "standard",
+    "price": 2700.0
+  },
+  {
+    "tag": "disc_probe_w50",
+    "weight_kg": 50,
+    "distance_km": 500,
+    "category": "standard",
+    "price": 2925.0
+  },
+  {
+    "tag": "disc_probe_w50",
+    "weight_kg": 50,
+    "distance_km": 700,
+    "category": "standard",
+    "price": 3375.0
+  },
+  {
+    "tag": "disc_probe_w50",
+    "weight_kg": 50,
+    "distance_km": 1000,
+    "category": "standard",
+    "price": 4050.0
+  },
+  {
+    "tag": "disc_probe_w50",
+    "weight_kg": 50,
+    "distance_km": 1500,
+    "category": "standard",
+    "price": 5175.0
+  },
+  {
+    "tag": "disc_probe_w50",
+    "weight_kg": 50,
+    "distance_km": 2000,
+    "category": "standard",
+    "price": 6300.0
+  },
+  {
+    "tag": "disc_probe_w50",
+    "weight_kg": 50,
+    "distance_km": 3000,
+    "category": "standard",
+    "price": 8550.0
+  },
+  {
+    "tag": "disc_probe_w50",
+    "weight_kg": 50,
+    "distance_km": 5000,
+    "category": "standard",
+    "price": 13050.0
+  },
+  {
+    "tag": "disc_probe_w100",
+    "weight_kg": 100,
+    "distance_km": 100,
+    "category": "standard",
+    "price": 3825.0
+  },
+  {
+    "tag": "disc_probe_w100",
+    "weight_kg": 100,
+    "distance_km": 260,
+    "category": "standard",
+    "price": 4185.0
+  },
+  {
+    "tag": "disc_probe_w100",
+    "weight_kg": 100,
+    "distance_km": 280,
+    "category": "standard",
+    "price": 4230.0
+  },
+  {
+    "tag": "disc_probe_w100",
+    "weight_kg": 100,
+    "distance_km": 300,
+    "category": "standard",
+    "price": 4275.0
+  },
+  {
+    "tag": "disc_probe_w100",
+    "weight_kg": 100,
+    "distance_km": 400,
+    "category": "standard",
+    "price": 4500.0
+  },
+  {
+    "tag": "disc_probe_w100",
+    "weight_kg": 100,
+    "distance_km": 500,
+    "category": "standard",
+    "price": 4725.0
+  },
+  {
+    "tag": "disc_probe_w100",
+    "weight_kg": 100,
+    "distance_km": 700,
+    "category": "standard",
+    "price": 5175.0
+  },
+  {
+    "tag": "disc_probe_w100",
+    "weight_kg": 100,
+    "distance_km": 1000,
+    "category": "standard",
+    "price": 5850.0
+  },
+  {
+    "tag": "disc_probe_w100",
+    "weight_kg": 100,
+    "distance_km": 1500,
+    "category": "standard",
+    "price": 6975.0
+  },
+  {
+    "tag": "disc_probe_w100",
+    "weight_kg": 100,
+    "distance_km": 2000,
+    "category": "standard",
+    "price": 8100.0
+  },
+  {
+    "tag": "disc_probe_w100",
+    "weight_kg": 100,
+    "distance_km": 3000,
+    "category": "standard",
+    "price": 10350.0
+  },
+  {
+    "tag": "disc_probe_w100",
+    "weight_kg": 100,
+    "distance_km": 5000,
+    "category": "standard",
+    "price": 14850.0
+  }
+]

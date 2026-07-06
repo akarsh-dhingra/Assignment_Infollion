@@ -1,0 +1,3323 @@
+[
+  {
+    "tag": "grid",
+    "weight_kg": 0.1,
+    "distance_km": 1,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 22.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.1,
+    "distance_km": 50,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 145.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.1,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 270.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.1,
+    "distance_km": 150,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 395.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.1,
+    "distance_km": 200,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 520.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.1,
+    "distance_km": 249,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 642.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.1,
+    "distance_km": 250,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 645.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.1,
+    "distance_km": 251,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 647.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.1,
+    "distance_km": 260,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 670.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.1,
+    "distance_km": 300,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 770.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.1,
+    "distance_km": 500,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1143.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.1,
+    "distance_km": 1000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2268.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.1,
+    "distance_km": 2000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 4518.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.1,
+    "distance_km": 3000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 6768.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.1,
+    "distance_km": 5000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 11268.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.5,
+    "distance_km": 1,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 22.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.5,
+    "distance_km": 50,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 145.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.5,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 270.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.5,
+    "distance_km": 150,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 395.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.5,
+    "distance_km": 200,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 520.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.5,
+    "distance_km": 249,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 642.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.5,
+    "distance_km": 250,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 645.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.5,
+    "distance_km": 251,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 647.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.5,
+    "distance_km": 260,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 670.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.5,
+    "distance_km": 300,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 770.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.5,
+    "distance_km": 500,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1143.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.5,
+    "distance_km": 1000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2268.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.5,
+    "distance_km": 2000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 4518.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.5,
+    "distance_km": 3000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 6768.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 0.5,
+    "distance_km": 5000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 11268.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 1,
+    "distance_km": 1,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 42.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 1,
+    "distance_km": 50,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 165.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 1,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 290.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 1,
+    "distance_km": 150,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 415.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 1,
+    "distance_km": 200,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 540.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 1,
+    "distance_km": 249,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 662.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 1,
+    "distance_km": 250,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 665.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 1,
+    "distance_km": 251,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 667.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 1,
+    "distance_km": 260,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 690.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 1,
+    "distance_km": 300,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 790.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 1,
+    "distance_km": 500,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1161.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 1,
+    "distance_km": 1000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2286.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 1,
+    "distance_km": 2000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 4536.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 1,
+    "distance_km": 3000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 6786.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 1,
+    "distance_km": 5000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 11286.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 2,
+    "distance_km": 1,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 82.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 2,
+    "distance_km": 50,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 205.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 2,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 330.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 2,
+    "distance_km": 150,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 455.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 2,
+    "distance_km": 200,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 580.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 2,
+    "distance_km": 249,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 702.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 2,
+    "distance_km": 250,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 705.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 2,
+    "distance_km": 251,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 707.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 2,
+    "distance_km": 260,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 730.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 2,
+    "distance_km": 300,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 747.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 2,
+    "distance_km": 500,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1197.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 2,
+    "distance_km": 1000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2322.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 2,
+    "distance_km": 2000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 4572.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 2,
+    "distance_km": 3000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 6822.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 2,
+    "distance_km": 5000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 11322.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 3,
+    "distance_km": 1,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 122.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 3,
+    "distance_km": 50,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 245.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 3,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 370.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 3,
+    "distance_km": 150,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 495.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 3,
+    "distance_km": 200,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 620.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 3,
+    "distance_km": 249,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 742.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 3,
+    "distance_km": 250,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 745.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 3,
+    "distance_km": 251,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 747.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 3,
+    "distance_km": 260,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 770.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 3,
+    "distance_km": 300,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 783.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 3,
+    "distance_km": 500,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1233.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 3,
+    "distance_km": 1000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2358.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 3,
+    "distance_km": 2000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 4608.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 3,
+    "distance_km": 3000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 6858.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 3,
+    "distance_km": 5000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 11358.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 5,
+    "distance_km": 1,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 202.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 5,
+    "distance_km": 50,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 325.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 5,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 450.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 5,
+    "distance_km": 150,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 575.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 5,
+    "distance_km": 200,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 700.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 5,
+    "distance_km": 249,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 740.25
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 5,
+    "distance_km": 250,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 742.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 5,
+    "distance_km": 251,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 744.75
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 5,
+    "distance_km": 260,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 765.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 5,
+    "distance_km": 300,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 855.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 5,
+    "distance_km": 500,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1305.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 5,
+    "distance_km": 1000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2430.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 5,
+    "distance_km": 2000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 4680.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 5,
+    "distance_km": 3000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 6930.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 5,
+    "distance_km": 5000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 11430.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 7,
+    "distance_km": 1,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 282.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 7,
+    "distance_km": 50,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 405.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 7,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 530.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 7,
+    "distance_km": 150,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 655.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 7,
+    "distance_km": 200,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 780.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 7,
+    "distance_km": 249,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 812.25
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 7,
+    "distance_km": 250,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 814.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 7,
+    "distance_km": 251,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 816.75
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 7,
+    "distance_km": 260,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 837.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 7,
+    "distance_km": 300,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 927.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 7,
+    "distance_km": 500,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1377.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 7,
+    "distance_km": 1000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2502.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 7,
+    "distance_km": 2000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 4752.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 7,
+    "distance_km": 3000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 7002.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 7,
+    "distance_km": 5000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 11502.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10,
+    "distance_km": 1,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 402.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10,
+    "distance_km": 50,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 525.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 650.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10,
+    "distance_km": 150,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 775.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10,
+    "distance_km": 200,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 810.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10,
+    "distance_km": 249,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 920.25
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10,
+    "distance_km": 250,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 922.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10,
+    "distance_km": 251,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 924.75
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10,
+    "distance_km": 260,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 945.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10,
+    "distance_km": 300,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1035.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10,
+    "distance_km": 500,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1485.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10,
+    "distance_km": 1000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2610.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10,
+    "distance_km": 2000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 4860.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10,
+    "distance_km": 3000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 7110.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10,
+    "distance_km": 5000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 11610.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10.5,
+    "distance_km": 1,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 422.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10.5,
+    "distance_km": 50,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 545.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10.5,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 670.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10.5,
+    "distance_km": 150,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 795.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10.5,
+    "distance_km": 200,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 828.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10.5,
+    "distance_km": 249,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 938.25
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10.5,
+    "distance_km": 250,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 940.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10.5,
+    "distance_km": 251,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 942.75
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10.5,
+    "distance_km": 260,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 963.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10.5,
+    "distance_km": 300,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1053.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10.5,
+    "distance_km": 500,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1503.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10.5,
+    "distance_km": 1000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2628.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10.5,
+    "distance_km": 2000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 4878.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10.5,
+    "distance_km": 3000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 7128.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 10.5,
+    "distance_km": 5000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 11628.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 11,
+    "distance_km": 1,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 442.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 11,
+    "distance_km": 50,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 565.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 11,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 690.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 11,
+    "distance_km": 150,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 733.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 11,
+    "distance_km": 200,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 846.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 11,
+    "distance_km": 249,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 956.25
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 11,
+    "distance_km": 250,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 958.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 11,
+    "distance_km": 251,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 960.75
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 11,
+    "distance_km": 260,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 981.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 11,
+    "distance_km": 300,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1071.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 11,
+    "distance_km": 500,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1521.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 11,
+    "distance_km": 1000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2646.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 11,
+    "distance_km": 2000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 4896.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 11,
+    "distance_km": 3000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 7146.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 11,
+    "distance_km": 5000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 11646.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 12,
+    "distance_km": 1,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 482.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 12,
+    "distance_km": 50,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 605.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 12,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 730.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 12,
+    "distance_km": 150,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 769.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 12,
+    "distance_km": 200,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 882.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 12,
+    "distance_km": 249,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 992.25
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 12,
+    "distance_km": 250,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 994.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 12,
+    "distance_km": 251,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 996.75
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 12,
+    "distance_km": 260,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1017.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 12,
+    "distance_km": 300,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1107.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 12,
+    "distance_km": 500,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1557.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 12,
+    "distance_km": 1000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2682.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 12,
+    "distance_km": 2000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 4932.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 12,
+    "distance_km": 3000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 7182.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 12,
+    "distance_km": 5000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 11682.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 13,
+    "distance_km": 1,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 522.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 13,
+    "distance_km": 50,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 645.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 13,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 770.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 13,
+    "distance_km": 150,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 805.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 13,
+    "distance_km": 200,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 918.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 13,
+    "distance_km": 249,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1028.25
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 13,
+    "distance_km": 250,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1030.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 13,
+    "distance_km": 251,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1032.75
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 13,
+    "distance_km": 260,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1053.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 13,
+    "distance_km": 300,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1143.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 13,
+    "distance_km": 500,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1593.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 13,
+    "distance_km": 1000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2718.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 13,
+    "distance_km": 2000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 4968.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 13,
+    "distance_km": 3000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 7218.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 13,
+    "distance_km": 5000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 11718.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14,
+    "distance_km": 1,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 562.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14,
+    "distance_km": 50,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 685.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 729.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14,
+    "distance_km": 150,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 841.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14,
+    "distance_km": 200,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 954.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14,
+    "distance_km": 249,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1064.25
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14,
+    "distance_km": 250,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1066.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14,
+    "distance_km": 251,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1068.75
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14,
+    "distance_km": 260,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1089.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14,
+    "distance_km": 300,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1179.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14,
+    "distance_km": 500,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1629.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14,
+    "distance_km": 1000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2754.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14,
+    "distance_km": 2000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 5004.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14,
+    "distance_km": 3000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 7254.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14,
+    "distance_km": 5000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 11754.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14.5,
+    "distance_km": 1,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 582.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14.5,
+    "distance_km": 50,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 705.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14.5,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 747.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14.5,
+    "distance_km": 150,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 859.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14.5,
+    "distance_km": 200,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 972.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14.5,
+    "distance_km": 249,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1082.25
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14.5,
+    "distance_km": 250,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1084.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14.5,
+    "distance_km": 251,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1086.75
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14.5,
+    "distance_km": 260,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1107.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14.5,
+    "distance_km": 300,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1197.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14.5,
+    "distance_km": 500,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1647.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14.5,
+    "distance_km": 1000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2772.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14.5,
+    "distance_km": 2000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 5022.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14.5,
+    "distance_km": 3000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 7272.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 14.5,
+    "distance_km": 5000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 11772.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 15,
+    "distance_km": 1,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 602.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 15,
+    "distance_km": 50,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 725.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 15,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 765.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 15,
+    "distance_km": 150,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 877.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 15,
+    "distance_km": 200,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 990.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 15,
+    "distance_km": 249,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1100.25
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 15,
+    "distance_km": 250,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1102.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 15,
+    "distance_km": 251,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1104.75
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 15,
+    "distance_km": 260,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1125.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 15,
+    "distance_km": 300,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1215.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 15,
+    "distance_km": 500,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1665.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 15,
+    "distance_km": 1000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2790.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 15,
+    "distance_km": 2000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 5040.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 15,
+    "distance_km": 3000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 7290.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 15,
+    "distance_km": 5000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 11790.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 16,
+    "distance_km": 1,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 642.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 16,
+    "distance_km": 50,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 765.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 16,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 801.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 16,
+    "distance_km": 150,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 913.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 16,
+    "distance_km": 200,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1026.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 16,
+    "distance_km": 249,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1136.25
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 16,
+    "distance_km": 250,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1138.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 16,
+    "distance_km": 251,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1140.75
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 16,
+    "distance_km": 260,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1161.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 16,
+    "distance_km": 300,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1251.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 16,
+    "distance_km": 500,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1701.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 16,
+    "distance_km": 1000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2826.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 16,
+    "distance_km": 2000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 5076.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 16,
+    "distance_km": 3000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 7326.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 16,
+    "distance_km": 5000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 11826.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 18,
+    "distance_km": 1,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 722.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 18,
+    "distance_km": 50,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 760.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 18,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 873.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 18,
+    "distance_km": 150,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 985.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 18,
+    "distance_km": 200,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1098.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 18,
+    "distance_km": 249,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1208.25
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 18,
+    "distance_km": 250,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1210.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 18,
+    "distance_km": 251,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1212.75
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 18,
+    "distance_km": 260,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1233.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 18,
+    "distance_km": 300,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1323.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 18,
+    "distance_km": 500,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1773.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 18,
+    "distance_km": 1000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2898.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 18,
+    "distance_km": 2000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 5148.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 18,
+    "distance_km": 3000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 7398.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 18,
+    "distance_km": 5000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 11898.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 20,
+    "distance_km": 1,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 722.25
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 20,
+    "distance_km": 50,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 832.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 20,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 945.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 20,
+    "distance_km": 150,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1057.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 20,
+    "distance_km": 200,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1170.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 20,
+    "distance_km": 249,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1280.25
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 20,
+    "distance_km": 250,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1282.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 20,
+    "distance_km": 251,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1284.75
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 20,
+    "distance_km": 260,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1305.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 20,
+    "distance_km": 300,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1395.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 20,
+    "distance_km": 500,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1845.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 20,
+    "distance_km": 1000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2970.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 20,
+    "distance_km": 2000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 5220.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 20,
+    "distance_km": 3000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 7470.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 20,
+    "distance_km": 5000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 11970.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 30,
+    "distance_km": 1,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1082.25
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 30,
+    "distance_km": 50,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1192.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 30,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1305.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 30,
+    "distance_km": 150,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1417.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 30,
+    "distance_km": 200,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1530.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 30,
+    "distance_km": 249,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1640.25
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 30,
+    "distance_km": 250,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1642.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 30,
+    "distance_km": 251,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1644.75
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 30,
+    "distance_km": 260,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1665.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 30,
+    "distance_km": 300,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1755.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 30,
+    "distance_km": 500,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2205.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 30,
+    "distance_km": 1000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 3330.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 30,
+    "distance_km": 2000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 5580.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 30,
+    "distance_km": 3000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 7830.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 30,
+    "distance_km": 5000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 12330.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 50,
+    "distance_km": 1,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1802.25
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 50,
+    "distance_km": 50,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 1912.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 50,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2025.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 50,
+    "distance_km": 150,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2137.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 50,
+    "distance_km": 200,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2250.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 50,
+    "distance_km": 249,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2360.25
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 50,
+    "distance_km": 250,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2362.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 50,
+    "distance_km": 251,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2364.75
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 50,
+    "distance_km": 260,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2385.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 50,
+    "distance_km": 300,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2475.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 50,
+    "distance_km": 500,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2925.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 50,
+    "distance_km": 1000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 4050.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 50,
+    "distance_km": 2000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 6300.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 50,
+    "distance_km": 3000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 8550.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 50,
+    "distance_km": 5000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 13050.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 75,
+    "distance_km": 1,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2702.25
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 75,
+    "distance_km": 50,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2812.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 75,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2925.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 75,
+    "distance_km": 150,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 3037.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 75,
+    "distance_km": 200,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 3150.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 75,
+    "distance_km": 249,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 3260.25
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 75,
+    "distance_km": 250,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 3262.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 75,
+    "distance_km": 251,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 3264.75
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 75,
+    "distance_km": 260,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 3285.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 75,
+    "distance_km": 300,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 3375.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 75,
+    "distance_km": 500,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 3825.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 75,
+    "distance_km": 1000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 4950.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 75,
+    "distance_km": 2000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 7200.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 75,
+    "distance_km": 3000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 9450.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 75,
+    "distance_km": 5000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 13950.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 100,
+    "distance_km": 1,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 3602.25
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 100,
+    "distance_km": 50,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 3712.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 100,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 3825.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 100,
+    "distance_km": 150,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 3937.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 100,
+    "distance_km": 200,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 4050.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 100,
+    "distance_km": 249,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 4160.25
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 100,
+    "distance_km": 250,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 4162.5
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 100,
+    "distance_km": 251,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 4164.75
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 100,
+    "distance_km": 260,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 4185.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 100,
+    "distance_km": 300,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 4275.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 100,
+    "distance_km": 500,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 4725.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 100,
+    "distance_km": 1000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 5850.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 100,
+    "distance_km": 2000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 8100.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 100,
+    "distance_km": 3000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 10350.0
+  },
+  {
+    "tag": "grid",
+    "weight_kg": 100,
+    "distance_km": 5000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 14850.0
+  },
+  {
+    "tag": "weight_transition",
+    "weight_kg": 10.0,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 650.0
+  },
+  {
+    "tag": "weight_transition",
+    "weight_kg": 10.1,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 670.0
+  },
+  {
+    "tag": "weight_transition",
+    "weight_kg": 10.2,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 670.0
+  },
+  {
+    "tag": "weight_transition",
+    "weight_kg": 10.3,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 670.0
+  },
+  {
+    "tag": "weight_transition",
+    "weight_kg": 10.5,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 670.0
+  },
+  {
+    "tag": "weight_transition",
+    "weight_kg": 10.7,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 690.0
+  },
+  {
+    "tag": "weight_transition",
+    "weight_kg": 11.0,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 690.0
+  },
+  {
+    "tag": "weight_transition",
+    "weight_kg": 11.5,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 710.0
+  },
+  {
+    "tag": "weight_transition",
+    "weight_kg": 12.0,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 730.0
+  },
+  {
+    "tag": "weight_transition",
+    "weight_kg": 12.5,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 750.0
+  },
+  {
+    "tag": "weight_transition",
+    "weight_kg": 13.0,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 770.0
+  },
+  {
+    "tag": "weight_transition",
+    "weight_kg": 13.5,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 790.0
+  },
+  {
+    "tag": "weight_transition",
+    "weight_kg": 14.0,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 729.0
+  },
+  {
+    "tag": "weight_transition",
+    "weight_kg": 14.5,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 747.0
+  },
+  {
+    "tag": "weight_transition",
+    "weight_kg": 14.9,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 765.0
+  },
+  {
+    "tag": "weight_transition",
+    "weight_kg": 15.0,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 765.0
+  },
+  {
+    "tag": "weight_transition",
+    "weight_kg": 15.1,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 783.0
+  },
+  {
+    "tag": "distance_transition",
+    "weight_kg": 2,
+    "distance_km": 240,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 680.0
+  },
+  {
+    "tag": "distance_transition",
+    "weight_kg": 2,
+    "distance_km": 245,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 692.5
+  },
+  {
+    "tag": "distance_transition",
+    "weight_kg": 2,
+    "distance_km": 249,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 702.5
+  },
+  {
+    "tag": "distance_transition",
+    "weight_kg": 2,
+    "distance_km": 249.5,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 703.75
+  },
+  {
+    "tag": "distance_transition",
+    "weight_kg": 2,
+    "distance_km": 250,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 705.0
+  },
+  {
+    "tag": "distance_transition",
+    "weight_kg": 2,
+    "distance_km": 250.5,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 706.25
+  },
+  {
+    "tag": "distance_transition",
+    "weight_kg": 2,
+    "distance_km": 251,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 707.5
+  },
+  {
+    "tag": "distance_transition",
+    "weight_kg": 2,
+    "distance_km": 252,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 710.0
+  },
+  {
+    "tag": "distance_transition",
+    "weight_kg": 2,
+    "distance_km": 255,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 717.5
+  },
+  {
+    "tag": "distance_transition",
+    "weight_kg": 2,
+    "distance_km": 260,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 730.0
+  },
+  {
+    "tag": "category_large_w20_d100",
+    "weight_kg": 20,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 945.0
+  },
+  {
+    "tag": "category_large_w20_d100",
+    "weight_kg": 20,
+    "distance_km": 100,
+    "category": "electronics",
+    "express": false,
+    "coupon": "",
+    "price": 1228.5
+  },
+  {
+    "tag": "category_large_w20_d100",
+    "weight_kg": 20,
+    "distance_km": 100,
+    "category": "fragile",
+    "express": false,
+    "coupon": "",
+    "price": 1080.0
+  },
+  {
+    "tag": "category_large_w20_d2000",
+    "weight_kg": 20,
+    "distance_km": 2000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 5220.0
+  },
+  {
+    "tag": "category_large_w20_d2000",
+    "weight_kg": 20,
+    "distance_km": 2000,
+    "category": "electronics",
+    "express": false,
+    "coupon": "",
+    "price": 6786.0
+  },
+  {
+    "tag": "category_large_w20_d2000",
+    "weight_kg": 20,
+    "distance_km": 2000,
+    "category": "fragile",
+    "express": false,
+    "coupon": "",
+    "price": 5355.0
+  },
+  {
+    "tag": "category_large_w50_d100",
+    "weight_kg": 50,
+    "distance_km": 100,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 2025.0
+  },
+  {
+    "tag": "category_large_w50_d100",
+    "weight_kg": 50,
+    "distance_km": 100,
+    "category": "electronics",
+    "express": false,
+    "coupon": "",
+    "price": 2632.5
+  },
+  {
+    "tag": "category_large_w50_d100",
+    "weight_kg": 50,
+    "distance_km": 100,
+    "category": "fragile",
+    "express": false,
+    "coupon": "",
+    "price": 2160.0
+  },
+  {
+    "tag": "category_large_w50_d2000",
+    "weight_kg": 50,
+    "distance_km": 2000,
+    "category": "standard",
+    "express": false,
+    "coupon": "",
+    "price": 6300.0
+  },
+  {
+    "tag": "category_large_w50_d2000",
+    "weight_kg": 50,
+    "distance_km": 2000,
+    "category": "electronics",
+    "express": false,
+    "coupon": "",
+    "price": 8190.0
+  },
+  {
+    "tag": "category_large_w50_d2000",
+    "weight_kg": 50,
+    "distance_km": 2000,
+    "category": "fragile",
+    "express": false,
+    "coupon": "",
+    "price": 6435.0
+  }
+]
