@@ -1,0 +1,52 @@
+{
+  "model": {
+    "weight_rate": 20.0,
+    "tier_width": 0.5,
+    "per_km": 2.5,
+    "threshold": 800,
+    "multiplier": 0.9,
+    "strict_threshold": true,
+    "categories": {
+      "standard": [
+        "none",
+        0.0
+      ],
+      "electronics": [
+        "multiplier",
+        1.3
+      ],
+      "fragile": [
+        "fee",
+        150.0
+      ],
+      "books": [
+        "none",
+        0.0
+      ],
+      "clothing": [
+        "none",
+        0.0
+      ],
+      "food": [
+        "none",
+        0.0
+      ]
+    },
+    "coupon_amount": 100.0,
+    "operation_order": {
+      "category_before_threshold": true,
+      "coupon_after_discount": true,
+      "express_inert": true
+    }
+  },
+  "separability": {
+    "additively_separable": true,
+    "interaction_present": true,
+    "coupon_constant_flat": true,
+    "express_inert": true
+  },
+  "queries_used": 106,
+  "validation_cases": 5926,
+  "validation_mismatches": 0,
+  "validated": true
+}
